@@ -1,0 +1,6 @@
+Risk_Measure,Loss_USD
+95% VaR,4971.18
+99% VaR,8197.71
+95% Expected Shortfall,7103.58
+99% Expected Shortfall,10548.26
+Worst Historical Daily Loss,19805.6

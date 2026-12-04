@@ -1,0 +1,4 @@
+Scenario,Portfolio_Return,Monetary_Gain_Loss,Portfolio_Value_After_Shock,Risk_Rank
+Global Crisis,-0.0315,-31500.0,968500.0,1
+USD Strength,-0.021500000000000002,-21500.0,978500.0,2
+USD Weakness,0.021500000000000002,21500.0,1021500.0,3
