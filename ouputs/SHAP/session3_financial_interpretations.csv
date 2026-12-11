@@ -1,0 +1,6 @@
+Feature,Currency_Pair,Indicator,SHAP_Value,Direction,Explanation
+GBPUSD_Volatility_60D,GBP/USD,long-term volatility,-0.0010830346727743745,neutral,The GBP/USD long-term volatility had no material directional effect on the model's predicted future GBP/USD volatility. Its SHAP contribution was -0.001083.
+GBPUSD_Volatility_20D,GBP/USD,medium-term volatility,-0.00043758144602179527,neutral,The GBP/USD medium-term volatility had no material directional effect on the model's predicted future GBP/USD volatility. Its SHAP contribution was -0.000438.
+USDJPY_Volatility_20D,USD/JPY,medium-term volatility,0.0004035536840092391,downward,The USD/JPY medium-term volatility reduced the model's predicted future GBP/USD volatility. Its SHAP contribution was 0.000404.
+USDJPY_Return_5D,USD/JPY,five-day price return,0.000251973484409973,downward,The USD/JPY five-day price return reduced the model's predicted future GBP/USD volatility. Its SHAP contribution was 0.000252.
+USDJPY_Volatility_60D,USD/JPY,long-term volatility,-0.0002312822180101648,neutral,The USD/JPY long-term volatility had no material directional effect on the model's predicted future GBP/USD volatility. Its SHAP contribution was -0.000231.
