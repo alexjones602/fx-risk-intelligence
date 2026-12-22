@@ -1,0 +1,27 @@
+# FX risk assessment | 3 November 2026
+
+## Executive summary
+
+**USD/JPY had the highest reported volatility (5.28%), while EUR/USD recorded the largest 30-day move in absolute terms, falling 2.389%.** GBP/USD and USD/JPY posted smaller gains. USD/JPY also had the highest count of invalid OHLC records, making it the first priority for data validation. The supplied data do not establish whether the volatility figures are annualised.
+
+## Currency pair analysis
+
+| Currency pair | Latest close | 30-day return | Reported volatility | Historical interpretation |
+|---|---:|---:|---:|---|
+| GBP/USD | 1.34187 | +0.357% | 4.92% | Sterling strengthened modestly against the US dollar. |
+| EUR/USD | 1.11907 | −2.389% | 4.31% | The euro weakened against the US dollar, posting the largest absolute move despite having the lowest reported volatility. |
+| USD/JPY | 158.194 | +0.524% | 5.28% | The US dollar strengthened against the yen. The pair had the largest positive return and the highest reported volatility. |
+
+## Volatility comparison and annualisation
+
+The reported volatility ranking is **USD/JPY (5.28%) > GBP/USD (4.92%) > EUR/USD (4.31%)**. If “30 Day Volatility” denotes an annualised estimate calculated over a 30-day lookback, these figures are directly comparable as annualised rates. If it denotes volatility over a 30-day horizon, the annualised levels cannot be confirmed without the calculation method and day-count convention. A common annualisation factor would preserve the ranking. Volatility measures variability, not direction.
+
+## Data quality
+
+Invalid OHLC counts were **71 for USD/JPY, 35 for EUR/USD and 28 for GBP/USD**. These are counts, not error rates: the total number of records, the dates affected and the validation rules were not supplied. It is also unclear whether the invalid records affected the closing prices or entered the return and volatility calculations. Reconcile the flagged records, starting with USD/JPY, before using the metrics for risk limits or hedge sizing.
+
+## Potential FX risk implications
+
+- **USD/JPY:** Prioritise two-way stress testing for material exposures, given the highest reported variability. The positive historical return does not imply further yen weakness.
+- **EUR/USD:** Review unhedged long-euro exposures against USD. The largest realised move occurred in the pair with the lowest reported volatility, so the volatility ranking alone would not have identified the largest 30-day loss for a long base-currency position.
+- **Portfolio:** The snapshot describes past moves, not forward-looking expectations. Without position sizes, hedge coverage and cross-pair correlations, it does not support a quantified portfolio loss estimate or a hedge adjustment on its own.

@@ -1,6 +1,6 @@
 # AI-Powered FX Risk Intelligence Platform
 
-# Week 6 – Session 1: Explaining the XGBoost Model
+# Week 6 – Session 2: Explaining the XGBoost Model
 
 ## 1. Introduction
 
